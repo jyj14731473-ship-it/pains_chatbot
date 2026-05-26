@@ -1,0 +1,22 @@
+{
+  "name": "pains-chatbot",
+  "version": "1.0.0",
+  "description": "PAINS official chatbot widget and Vercel API",
+  "type": "module",
+  "main": "api/chat.js",
+  "scripts": {
+    "set-google-key": "node scripts/set-google-service-account-key.mjs",
+    "check-sheets": "node scripts/check-google-sheets.mjs",
+    "check": "node --check api/chat.js && node --check lib/env.js && node --check lib/answers.js && node --check lib/sheets.js && node --check lib/prompt.js && node --check widget/chatbot.js && node --check scripts/check-google-sheets.mjs && node --check scripts/set-google-service-account-key.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "googleapis": "^172.0.0",
+    "openai": "^6.39.0"
+  },
+  "devDependencies": {
+    "vercel": "^54.4.1"
+  }
+}
